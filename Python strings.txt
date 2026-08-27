@@ -1,0 +1,556 @@
+`Python_Strings.md`
+
+Create a file named **`Python_Strings.md`** and paste this:
+
+```markdown
+# Python Strings
+
+A **string** is a sequence of characters enclosed inside single quotes, double quotes, or triple quotes.
+
+Strings are used to store text in Python.
+
+---
+
+# 1. Creating a String
+
+Strings can be created using single or double quotes.
+
+```python
+name = "Triveni"
+language = 'Python'
+
+print(name)
+print(language)
+
+Triple quotes can be used for multi-line strings.
+
+message = """This is
+a multi-line
+string."""
+
+print(message)
+2. String Indexing
+
+Indexing is used to access individual characters of a string.
+
+Python indexing starts from 0.
+
+name = "Python"
+
+print(name[0])
+print(name[1])
+print(name[5])
+
+Output:
+
+P
+y
+n
+3. Negative Indexing
+
+Negative indexing starts from the end of the string.
+
+name = "Python"
+
+print(name[-1])
+print(name[-2])
+
+Output:
+
+n
+o
+4. String Slicing
+
+Slicing is used to extract a part of a string.
+
+Syntax
+string[start:end]
+
+The ending index is not included.
+
+text = "Python"
+
+print(text[0:3])
+print(text[2:6])
+
+Output:
+
+Pyt
+thon
+Using Step
+text = "Python"
+
+print(text[::2])
+
+Output:
+
+Pto
+5. Reversing a String
+
+A string can be reversed using slicing.
+
+text = "Python"
+
+print(text[::-1])
+
+Output:
+
+nohtyP
+6. String Immutability
+
+Strings are immutable, which means their characters cannot be changed directly after creation.
+
+text = "Python"
+
+# text[0] = "J"   # Error
+
+Instead, create a new string.
+
+text = "Python"
+
+text = "J" + text[1:]
+
+print(text)
+
+Output:
+
+Jython
+7. String Concatenation
+
+Concatenation means joining two or more strings using +.
+
+first_name = "Triveni"
+last_name = "Anakapalli"
+
+full_name = first_name + " " + last_name
+
+print(full_name)
+
+Output:
+
+Triveni Anakapalli
+8. String Repetition
+
+The * operator can repeat a string.
+
+text = "Python "
+
+print(text * 3)
+
+Output:
+
+Python Python Python
+9. String Length
+
+The len() function returns the number of characters in a string.
+
+text = "Python"
+
+print(len(text))
+
+Output:
+
+6
+10. Checking Membership
+
+The in operator checks whether a value exists in a string.
+
+text = "Python Programming"
+
+print("Python" in text)
+print("Java" in text)
+
+Output:
+
+True
+False
+
+The not in operator checks whether a value does not exist.
+
+print("Java" not in text)
+11. Changing String Case
+upper()
+
+Converts the string to uppercase.
+
+text = "python"
+
+print(text.upper())
+
+Output:
+
+PYTHON
+lower()
+
+Converts the string to lowercase.
+
+text = "PYTHON"
+
+print(text.lower())
+
+Output:
+
+python
+title()
+
+Converts the first character of each word to uppercase.
+
+text = "python programming"
+
+print(text.title())
+
+Output:
+
+Python Programming
+capitalize()
+
+Capitalizes the first character.
+
+text = "python programming"
+
+print(text.capitalize())
+
+Output:
+
+Python programming
+12. Removing Spaces
+strip()
+
+Removes spaces from both ends.
+
+text = "  Python  "
+
+print(text.strip())
+lstrip()
+
+Removes spaces from the left.
+
+text = "  Python"
+
+print(text.lstrip())
+rstrip()
+
+Removes spaces from the right.
+
+text = "Python  "
+
+print(text.rstrip())
+13. Replacing Text
+
+The replace() method replaces one value with another.
+
+text = "I like Java"
+
+new_text = text.replace("Java", "Python")
+
+print(new_text)
+
+Output:
+
+I like Python
+14. Finding Text
+
+The find() method returns the position of the first occurrence.
+
+text = "Python Programming"
+
+print(text.find("Python"))
+
+Output:
+
+0
+
+If the value is not found, find() returns -1.
+
+15. Checking the Start and End
+startswith()
+text = "Python Programming"
+
+print(text.startswith("Python"))
+
+Output:
+
+True
+endswith()
+text = "Python Programming"
+
+print(text.endswith("Programming"))
+
+Output:
+
+True
+16. Counting Characters
+
+The count() method counts how many times a value appears.
+
+text = "banana"
+
+print(text.count("a"))
+
+Output:
+
+3
+17. Splitting a String
+
+The split() method converts a string into a list.
+
+text = "Python SQL Java"
+
+languages = text.split()
+
+print(languages)
+
+Output:
+
+['Python', 'SQL', 'Java']
+
+We can also specify a separator.
+
+text = "Python,SQL,Java"
+
+print(text.split(","))
+18. Joining Strings
+
+The join() method joins elements of an iterable into a string.
+
+languages = ["Python", "SQL", "Java"]
+
+result = ", ".join(languages)
+
+print(result)
+
+Output:
+
+Python, SQL, Java
+19. String Formatting
+
+String formatting allows us to insert values into strings.
+
+f-Strings
+name = "Triveni"
+age = 22
+
+print(f"My name is {name} and I am {age} years old.")
+
+Output:
+
+My name is Triveni and I am 22 years old.
+20. Escape Characters
+
+Escape characters are used to represent special characters.
+
+New Line
+print("Hello\nPython")
+Tab
+print("Hello\tPython")
+Quotes
+print("He said \"Hello\"")
+
+Common escape characters:
+
+\n  New line
+\t  Tab
+\\  Backslash
+\'  Single quote
+\"  Double quote
+21. Raw Strings
+
+A raw string treats backslashes as normal characters.
+
+Use r before the string.
+
+path = r"C:\Users\Triveni\Documents"
+
+print(path)
+22. Checking String Content
+isalpha()
+
+Checks whether all characters are alphabetic.
+
+text = "Python"
+
+print(text.isalpha())
+isdigit()
+
+Checks whether all characters are digits.
+
+text = "12345"
+
+print(text.isdigit())
+isalnum()
+
+Checks whether all characters are letters or numbers.
+
+text = "Python123"
+
+print(text.isalnum())
+isspace()
+
+Checks whether the string contains only spaces.
+
+text = "   "
+
+print(text.isspace())
+23. Iterating Through a String
+
+A for loop can be used to access each character.
+
+text = "Python"
+
+for character in text:
+    print(character)
+
+Output:
+
+P
+y
+t
+h
+o
+n
+24. Comparing Strings
+
+Strings can be compared using comparison operators.
+
+a = "Python"
+b = "Python"
+
+print(a == b)
+
+Output:
+
+True
+
+Common operators:
+
+==   Equal
+!=   Not equal
+<    Less than
+>    Greater than
+<=   Less than or equal
+>=   Greater than or equal
+25. String Methods
+
+Some important Python string methods are:
+
+upper()
+lower()
+title()
+capitalize()
+strip()
+lstrip()
+rstrip()
+replace()
+find()
+count()
+startswith()
+endswith()
+split()
+join()
+
+Other useful methods include:
+
+isalpha()
+isdigit()
+isalnum()
+isspace()
+islower()
+isupper()
+istitle()
+26. Practical Example
+name = "  triveni  "
+
+name = name.strip()
+name = name.title()
+
+print(f"Welcome, {name}!")
+
+Output:
+
+Welcome, Triveni!
+27. Practical Programs
+
+Practice the following programs using strings:
+
+Reverse a string
+Check whether a string is a palindrome
+Count vowels
+Count consonants
+Count spaces
+Count words
+Count a specific character
+Find the length of a string
+Convert lowercase to uppercase
+Remove spaces from a string
+Replace a word in a string
+Check whether a string contains a specific word
+Find the largest word in a sentence
+Count the frequency of characters
+Check whether a string contains only numbers
+28. Quick Summary
+String
+↓
+Sequence of characters
+
+Indexing
+↓
+Access individual characters
+
+Slicing
+↓
+Extract part of a string
+
+Immutable
+↓
+String characters cannot be changed directly
+
+Concatenation
+↓
+Joining strings using +
+
+Repetition
+↓
+Repeating strings using *
+
+len()
+↓
+Returns string length
+
+split()
+↓
+Converts string into a list
+
+join()
+↓
+Combines elements into a string
+
+replace()
+↓
+Replaces text
+
+find()
+↓
+Searches for text
+
+upper()
+↓
+Converts to uppercase
+
+lower()
+↓
+Converts to lowercase
+
+strip()
+↓
+Removes leading and trailing spaces
+
+f-string
+↓
+Formats strings using variables
+29. Conclusion
+
+Strings are one of the most commonly used data types in Python.
+
+Understanding indexing, slicing, formatting, searching, replacing, splitting, joining, and string methods is essential for Python programming.
+
+⭐ This file is part of my Python learning journey and focuses on building strong programming fundamentals.
